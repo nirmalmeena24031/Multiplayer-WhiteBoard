@@ -2,8 +2,6 @@
 
 A real-time collaborative whiteboard that lets two users draw together over a local network. Built with Python using sockets for networking and Tkinter for the GUI.
 
-![Python](https://img.shields.io/badge/python-3.x-blue.svg)
-![License](https://img.shields.io/badge/license-MIT-green.svg)
 
 ## Features
 
